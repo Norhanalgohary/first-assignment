@@ -1,12 +1,238 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" style="background-color: rgb(127, 239, 249); justify-content: center;">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Build Norhan portfolio</title>
 </head>
-<body>
-    <h1>hi I am Norhan</h1>
-    <h2> welcome</h2>
+
+<body style="background-color: white; ">
+    <!-- title of the page -->
+    <h1 align="center" style="color:rgb(29, 77, 123);">Norhan Algohary Portfolio</h1>
+    <p align="center" style="color: rgb(29, 77, 123);">Front-End Developer</p>
+
+    <!-- the about me section -->
+    <h2 style="color: rgb(29, 77, 123);">About me</h2>
+    <table>
+        <tbody>
+            <tr>
+                <td rowspan="4"><img src="images/profile picture.jpg" alt="profile photo" width="300">
+                    <img src="images/Screenshot 2026-02-22 160715.png" alt="social media icons" width="300">
+                </td>
+                <td>Hello! Iam Norhan Algohary , a passionate web developer with over 5 years of experience in creating
+                    innovating digital solutions. I spcialize in full-stack development and have a keen intrest in
+                    modern web technologies.</td>
+            </tr>
+            <tr>
+                <td>
+                    <p>My journy in web development started during me college years,and since then i have been
+                        continuously learning and adapting to new technologies. I beleive in writing clean,efficient
+                        code and creating user-friendly interfaces</p>
+                </td>
+                </td>
+            </tr>
+            <tr>
+                <td style="background-color: rgb(127, 239, 249);">Skills</td>
+            </tr>
+            <tr>
+                <td>
+                    <ul>
+                        <a href="" target="_blank">
+                            <li>HTML</li>
+                        </a>
+                        <a href="" target="_blank">
+                            <li>CSS</li>
+                        </a>
+                        <a href="" target="_blank">
+                            <li>JS</li>
+                        </a>
+                        <a href="" target="_blank">
+                            <li>React</li>
+                        </a>
+                    </ul>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <br>
+    <br>
+
+    <!-- the experience section -->
+    <h2 style="color: rgb(29, 77, 123);">Experience Timeline</h2>
+    <p align="center">profissional expreience overview</p>
+    <table border="1" width="100%">
+        <thead style="background-color: rgb(29, 77, 123);" align="center">
+            <tr>
+                <td>Company</td>
+                <td>Logo</td>
+                <td>Role</td>
+                <td>Key achievements</td>
+                <td>Dates</td>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="2">TechCrop Solution</td>
+                <td rowspan="2"><img src="images/techcrop solutions logo.png" alt="techcrop solutions logo" width="100">
+                </td>
+                <td>Senior Full Stack Developer</td>
+                <td>
+                    <ul>
+                        <li>Lead development of web apps</li>
+                        <li>Mentored junior developers</li>
+                        <li>Designed scalable systems</li>
+                    </ul>
+                </td>
+                <td>Jan 2023 – Present</td>
+            </tr>
+            <tr>
+
+                <td>Full Stack Developer</td>
+                <td>
+                    <ul>
+                        <li>Developed responsive web applications</li>
+                        <li>Collaborated with design teams</li>
+                        <li>Optimized application performance</li>
+                    </ul>
+                </td>
+                <td>2021–2023</td>
+            </tr>
+            <tr>
+                <td>Digital Agency Pro</td>
+                <td><img src="images/digital agency pro logo.jpg" alt="digital agency pro logo" width="100"></td>
+                <td>Frontend Developer</td>
+                <td>
+                    <ul>
+                        <li>Built user interfaces from mockup</li>
+                        <li>Implemented responsive design</li>
+                        <li>Conduct code reviews</li>
+                    </ul>
+                </td>
+                <td>2019–2020</td>
+            </tr>
+            <tr>
+                <td>Web Design Studio</td>
+                <td><img src="images/web design studio logo.webp" alt="web design studio logo" width="100"></td>
+                <td>Junior Web Developer</td>
+                <td>
+                    <ul>
+                        <li>Maintained existing websites</li>
+                        <li>Fixed buges and implemented features</li>
+                        <li>Learned best practices</li>
+                    </ul>
+                </td>
+                <td>2019–2020</td>
+            </tr>
+            <tr>
+                <td colspan="5">Total Experience: 5++ years in web development</td>
+            </tr>
+        </tbody>
+    </table>
+    <br>
+    <br>
+
+    <!-- the contact me section -->
+    <h2 style="color: rgb(29, 77, 123);">Contact me</h2>
+    <p>Feel free to reache out to me using the form below. i would love to hear from you!</p>
+    <form>
+        <fieldset>
+            <legend>Personal Information</legend>
+            <table width="100%">
+                <tbody>
+                    <tr>
+                        <td width="50%"> <label for="fname">First Name:*</label>
+                            <input required type="text" id="fname" name="fname">
+                        </td>
+                        <td width="50%"><label for="lname"> Last Name:* </label>
+                            <input required type="text" id="lname" name="lname">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width="50%"><label for="email">Email Address:*</label>
+                            <input required type="email" id="email" name="email">
+                        </td>
+                        <td width="50%"><label for="phone">Phone Number:</label>
+                            <input required type="number" id="phone" name="phone">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width="50%"><label for="date">Preferred Meeting Date:</label>
+                            <input required type="date" id="date" name="date">
+                        </td>
+                        <td width="50%"><label for="time">Best Time TO Contact:</label>
+                            <input required type="time" id="time" name="time">
+                        </td>
+                    </tr>
+            </table>
+            </tbody>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Project Details</legend>
+            <table width="100%">
+                <tbody>
+                    <tr>
+                        <td width="50%"> <label for="pname">Project Name:*</label>
+                            <input required type="text" id="pname" name="pname">
+                        </td>
+                        <td width="50%"><label for="pdetails"> Project Details:* </label>
+                            <textarea name="pdetails" id="pdetails"></textarea>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width="50%">
+                            <p>Budget Range :</p>
+                            <input type="radio" name="budget" value="Under $5,000">
+                            <label for="budget">Under $5,000</label>
+                            <br>
+                            <input type="radio" name="budget" value="$5,000 - $10,000">
+                            <label for="budget"> $5,000 - $10,000</label>
+                            <br>
+                            <input type="radio" name="budget" value="$10,000 - $25,000">
+                            <label for="budget">$10,000 - $25,000</label>
+                            <br>
+                            <input type="radio" name="budget" value="Over $25,000">
+                            <label for="budget">Over $25,000</label>
+                        </td>
+                        <td width="50%">
+                            <p>Services Requires(Check all that apply):</p>
+                            <input type="checkbox" name="service" value="UI/UX Design">
+                            <label for="service">UI/UX Design</label>
+                            <br>
+                            <input type="checkbox" name="service" value="Frontend Development">
+                            <label for="service">Frontend Development</label>
+                            <br>
+                            <input type="checkbox" name="service" value="Backend Development">
+                            <label for="service"> Backend Development</label>
+                            <br>
+                            <input type="checkbox" name="service" value="Hosting & Deployment">
+                            <label for="service"> Hosting & Deployment</label>
+                            <br>
+                            <input type="checkbox" name="service" value="Maintenance & Support">
+                            <label for="service">Maintenance & Support</label>
+                            <br>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">How did you hear about me?
+                            <select name="sources">
+                                <option disabled selected>--select source</option>
+                                <option value="Linkedin">Linkedin</option>
+                                <option value="facebook">Facebook</option>
+                                <option value="Friend">A Friend</option>
+                            </select>
+                        </td>
+                    </tr>
+            </table>
+            </tbody>
+        </fieldset>
+        <br>
+        <br>
+        <button type="submit" style="background-color: aqua;"> send message</button>
+        <button type="reset" style="background-color: red;"> clear form</button>
+    </form>
+
 </body>
+
 </html>
